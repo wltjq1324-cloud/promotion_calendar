@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "generated_at": "2026-12-03 01:19:02",
+ "generated_at": "2026-12-03 01:56:43",
  "source": "ourbox-openapi",
  "api_calls": 76,
  "fetched_days": 9,
- "elapsed_ms": 75227,
+ "elapsed_ms": 73070,
  "config": {
   "leadTimeDays": 7,
   "reviewDays": 7,
@@ -79,8 +79,8 @@
     ]
    },
    "usage": {
-    "boxes": 8707,
-    "adjusted": 8707,
+    "boxes": 8708,
+    "adjusted": 8708,
     "since": "2026-10-06",
     "unknownShare": 0,
     "substituted": 0,
@@ -88,8 +88,8 @@
     "anchorDayRaw": 239,
     "alreadyDeducted": 219
    },
-   "est": 4827,
-   "rawEst": 4827,
+   "est": 4826,
+   "rawEst": 4826,
    "apiStock": {
     "total": 15752,
     "available": 15752,
@@ -156,7 +156,7 @@
     "2026-11-30": 4988,
     "2026-12-01": 4896,
     "2026-12-02": 4827,
-    "2026-12-03": 4827
+    "2026-12-03": 4826
    },
    "weekAvg": 547,
    "weekMax8": 3077,
@@ -242,14 +242,14 @@
     ]
    },
    "usage": {
-    "boxes": 6966,
-    "adjusted": 6966,
+    "boxes": 6972,
+    "adjusted": 6972,
     "since": "2026-09-18",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 1056,
-   "rawEst": 1056,
+   "est": 1050,
+   "rawEst": 1050,
    "apiStock": {
     "total": 8882,
     "available": 8882,
@@ -485,12 +485,12 @@
    "weekStart": "2026-11-29",
    "weekEnd": "2026-12-05",
    "days": 5,
-   "invoices": 715,
+   "invoices": 725,
    "unknown": 0,
-   "b1": 303,
-   "b2": 262,
+   "b1": 304,
+   "b2": 268,
    "b3": 12,
-   "b4": 126,
+   "b4": 129,
    "gift": 12,
    "paper": 0,
    "plain": 0,
@@ -2154,7 +2154,7 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-03 01:19:02"
+   "fetchedAt": "2026-12-03 01:56:43"
   },
   {
    "date": "2026-12-02",
@@ -2185,28 +2185,28 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-03 01:19:02"
+   "fetchedAt": "2026-12-03 01:56:43"
   },
   {
    "date": "2026-12-03",
-   "invoices": 50,
-   "lines": 80,
+   "invoices": 60,
+   "lines": 98,
    "noInvoiceGroups": 0,
    "noInvoiceQty": 0,
    "unknown": 0,
-   "byLookup": 34,
-   "byQty": 16,
+   "byLookup": 41,
+   "byQty": 19,
    "unknownSigs": [],
    "b2b": [],
-   "b1": 15,
-   "b2": 27,
+   "b1": 16,
+   "b2": 33,
    "b3": 0,
-   "b4": 8,
+   "b4": 11,
    "gift": 0,
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-03 01:19:02"
+   "fetchedAt": "2026-12-03 01:56:43"
   }
  ],
  "warnings": []
