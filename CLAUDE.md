@@ -1,6 +1,6 @@
 # promotion_calendar — 프로모션 캘린더 · SKU 재고 · 박스 실재고 (Claude Code 프로젝트 지침)
 
-밭(주) 온라인팀(존, wltjq1324@gmail.com)의 GitHub Pages 정적 사이트. 다른 저장소(`batt_ops` 운영포털, `b2c_dashboard_ourbox` 매출 대시보드)와의 관계와 비밀값 위치는 **`batt_ops/docs/REPO-MAP.md`**를 먼저 읽는다. 존과 일하는 규칙은 `batt_ops/CLAUDE.md`와 같다(끝까지 직접 하고 되묻지 않는다, 비밀값 출력 금지, 아워박스 정기 조회는 매일 08:00 1회).
+밭(주) 온라인팀(존, wltjq1324@gmail.com)의 GitHub Pages 정적 사이트. 다른 저장소(`batt_ops` 운영포털, `b2c_dashboard_ourbox` 매출 대시보드)와의 관계와 비밀값 위치는 **`batt_ops/docs/REPO-MAP.md`**를 먼저 읽는다. 존과 일하는 규칙은 `batt_ops/CLAUDE.md`와 같다(끝까지 직접 하고 되묻지 않는다, 비밀값 출력 금지, 아워박스 정기 조회는 매일 08:00 1회). **존에게 무엇이든 시킬 때는 그 자리에 바로 누를 수 있는 전체 링크(PR 페이지·설정 화면 주소)를 항상 붙인다. 번호만 쓰지 않는다**(존 2026-12-03 "앞으로 뭐 시킬거면 링크를 항상줘").
 
 ## 페이지·파일
 
