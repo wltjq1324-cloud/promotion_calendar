@@ -44,6 +44,7 @@
 - 워크플로 수동 실행 권한이 앱 토큰에 없다. `update-box-stock.yml`·`scripts/box-stock.mjs`·`box-stock-config.json`·`box-lookup.json` 변경을 푸시하면 즉시 1회 실행된다.
 - 두 워크플로가 모두 `main`에 커밋하므로 push 충돌 시 `git pull --rebase` 후 재시도(워크플로에 내장).
 - 화면은 파일만 읽는다. 새로고침 버튼이 아워박스를 부르지 않는다.
+- `/inven` 재고 파일 로드 3단계(2026-12-14): ① Pages의 `inventory-latest.json` ② 실패하면 저장소 원본 주소(raw.githubusercontent, 공개 저장소) ③ 그것도 실패하면 브라우저 `localStorage`의 마지막 성공본(`ourboxInventoryLastGood`). ②③을 쓰면 상단 라벨에 "(예비 경로)" / "(최신 로드 실패 · 저장본)"이 붙는다. 배경: 12/14 아침 "재고 파일: 데이터 대신 오류 페이지"로 화면이 0개가 됨 — 재현은 안 됐고 파일·배포 모두 정상이었다. Pages CDN은 `?t=` 쿼리를 캐시 키에서 무시(max-age 600)해서, 한 번 깨진 응답이 잡히면 재시도 3회가 같은 응답을 받는다. JSON이 아닐 때는 콘솔에 상태·형식·앞 80자를 남긴다.
 - 배포 = `main` 푸시(GitHub Pages). PR 관행 없음.
 
 ## 검증
