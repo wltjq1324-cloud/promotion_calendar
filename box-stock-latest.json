@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "generated_at": "2026-12-15 07:34:36",
+ "generated_at": "2026-12-16 00:01:51",
  "source": "ourbox-openapi",
- "api_calls": 33,
+ "api_calls": 34,
  "fetched_days": 3,
- "elapsed_ms": 26249,
+ "elapsed_ms": 30582,
  "config": {
   "leadTimeDays": 7,
   "reviewDays": 7,
@@ -42,14 +42,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 69,
-    "adjusted": 69,
+    "boxes": 144,
+    "adjusted": 144,
     "since": "2026-12-14",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 4009,
-   "rawEst": 4009,
+   "est": 3934,
+   "rawEst": 3934,
    "apiStock": {
     "total": 4078,
     "available": 4078,
@@ -61,13 +61,12 @@
    "weekMax8": 1007,
    "target": 1176,
    "orderQty": 0,
-   "daysCover": 57.3,
+   "daysCover": 56.2,
    "warnings": [
     "조정 이력 af_qty 합 7,882 ≠ 장부 역산 4,078 — 장부 역산 값을 사용"
    ],
    "receiptsDaily": {
     "2026-11-10": 1512,
-    "2026-11-04": 2520,
     "2026-11-17": 1440
    }
   },
@@ -94,14 +93,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 45,
-    "adjusted": 45,
+    "boxes": 76,
+    "adjusted": 76,
     "since": "2026-12-14",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 464,
-   "rawEst": 464,
+   "est": 433,
+   "rawEst": 433,
    "apiStock": {
     "total": 509,
     "available": 509,
@@ -112,8 +111,8 @@
    "weekAvg": 500,
    "weekMax8": 786,
    "target": 1200,
-   "orderQty": 740,
-   "daysCover": 6.5,
+   "orderQty": 780,
+   "daysCover": 6.1,
    "warnings": [
     "조정 이력 af_qty 합 0 ≠ 장부 역산 509 — 장부 역산 값을 사용"
    ],
@@ -145,14 +144,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 3,
-    "adjusted": 3,
+    "boxes": 5,
+    "adjusted": 5,
     "since": "2026-12-14",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 1007,
-   "rawEst": 1007,
+   "est": 1005,
+   "rawEst": 1005,
    "apiStock": {
     "total": 1010,
     "available": 1010,
@@ -164,18 +163,16 @@
    "weekMax8": 44,
    "target": 62,
    "orderQty": 0,
-   "daysCover": 271.1,
+   "daysCover": 270.6,
    "warnings": [
     "조정 이력 af_qty 합 560 ≠ 장부 역산 1,010 — 장부 역산 값을 사용"
    ],
-   "receiptsDaily": {
-    "2026-11-04": 340
-   }
+   "receiptsDaily": {}
   }
  ],
  "coverage": {
-  "lookup": 73,
-  "qty": 26.9,
+  "lookup": 72.8,
+  "qty": 27.1,
   "unknown": 0.1,
   "unknownSigs": [
    "G-O025x1|G-O082x1|G-O083x1|G-O084x1|G-O094x1|G-O095x1|G-O128x1|G-O163x10 ×1",
@@ -303,52 +300,21 @@
   {
    "weekStart": "2026-12-13",
    "weekEnd": "2026-12-19",
-   "days": 3,
-   "invoices": 614,
+   "days": 4,
+   "invoices": 748,
    "unknown": 1,
-   "b1": 241,
-   "b2": 177,
-   "b3": 7,
-   "b4": 182,
-   "gift": 6,
-   "paper": 0,
+   "b1": 316,
+   "b2": 208,
+   "b3": 9,
+   "b4": 202,
+   "gift": 11,
+   "paper": 1,
    "plain": 0,
    "other": 0,
    "partial": true
   }
  ],
  "daily": [
-  {
-   "date": "2026-11-04",
-   "invoices": 255,
-   "lines": 450,
-   "noInvoiceGroups": 1,
-   "noInvoiceQty": 1,
-   "unknown": 0,
-   "byLookup": 201,
-   "byQty": 54,
-   "unknownSigs": [],
-   "b2b": [
-    {
-     "code": "G-O034",
-     "productCode": "202927000028",
-     "name": "[L]오리지널 10개입",
-     "qty": 1,
-     "ch": [
-      "롯데홈쇼핑-직택배(일반)"
-     ]
-    }
-   ],
-   "b1": 77,
-   "b2": 109,
-   "b3": 8,
-   "b4": 50,
-   "gift": 11,
-   "paper": 0,
-   "plain": 0,
-   "other": 0,
-   "fetchedAt": "2026-11-06 12:18:18"
-  },
   {
    "date": "2026-11-05",
    "invoices": 251,
@@ -1932,28 +1898,77 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-15 07:34:36"
+   "fetchedAt": "2026-12-16 00:01:51"
   },
   {
    "date": "2026-12-15",
-   "invoices": 180,
-   "lines": 241,
+   "invoices": 314,
+   "lines": 502,
+   "noInvoiceGroups": 16,
+   "noInvoiceQty": 446,
+   "unknown": 0,
+   "byLookup": 262,
+   "byQty": 52,
+   "unknownSigs": [],
+   "b2b": [
+    {
+     "code": "G-O095",
+     "productCode": "202927000006",
+     "name": "치즈감자빵(5개입)",
+     "qty": 288,
+     "ch": [
+      "밭(파머스베이크샵)"
+     ]
+    },
+    {
+     "code": "G-O025",
+     "productCode": "202927000005",
+     "name": "오리지널(5개입)",
+     "qty": 144,
+     "ch": [
+      "밭(파머스베이크샵)"
+     ]
+    },
+    {
+     "code": "G-O034",
+     "productCode": "202927000028",
+     "name": "[L]오리지널 10개입",
+     "qty": 14,
+     "ch": [
+      "롯데홈쇼핑-직택배(일반)"
+     ]
+    }
+   ],
+   "b1": 144,
+   "b2": 76,
+   "b3": 5,
+   "b4": 83,
+   "gift": 5,
+   "paper": 1,
+   "plain": 0,
+   "other": 0,
+   "fetchedAt": "2026-12-16 00:01:51"
+  },
+  {
+   "date": "2026-12-16",
+   "invoices": 0,
+   "lines": 0,
    "noInvoiceGroups": 0,
    "noInvoiceQty": 0,
    "unknown": 0,
-   "byLookup": 168,
-   "byQty": 12,
+   "byLookup": 0,
+   "byQty": 0,
    "unknownSigs": [],
    "b2b": [],
-   "b1": 69,
-   "b2": 45,
-   "b3": 3,
-   "b4": 63,
+   "b1": 0,
+   "b2": 0,
+   "b3": 0,
+   "b4": 0,
    "gift": 0,
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-15 07:34:36"
+   "fetchedAt": "2026-12-16 00:01:51"
   }
  ],
  "warnings": []
