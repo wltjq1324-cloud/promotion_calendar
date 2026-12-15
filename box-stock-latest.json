@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "generated_at": "2026-12-16 01:10:51",
+ "generated_at": "2026-12-16 07:34:38",
  "source": "ourbox-openapi",
  "api_calls": 35,
  "fetched_days": 3,
- "elapsed_ms": 28370,
+ "elapsed_ms": 29870,
  "config": {
   "leadTimeDays": 7,
   "reviewDays": 7,
@@ -42,14 +42,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 185,
-    "adjusted": 185,
+    "boxes": 191,
+    "adjusted": 191,
     "since": "2026-12-14",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 3893,
-   "rawEst": 3893,
+   "est": 3887,
+   "rawEst": 3887,
    "apiStock": {
     "total": 4078,
     "available": 4078,
@@ -61,7 +61,7 @@
    "weekMax8": 1007,
    "target": 1176,
    "orderQty": 0,
-   "daysCover": 55.6,
+   "daysCover": 55.5,
    "warnings": [
     "조정 이력 af_qty 합 7,882 ≠ 장부 역산 4,078 — 장부 역산 값을 사용"
    ],
@@ -93,14 +93,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 115,
-    "adjusted": 115,
+    "boxes": 119,
+    "adjusted": 119,
     "since": "2026-12-14",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 394,
-   "rawEst": 394,
+   "est": 390,
+   "rawEst": 390,
    "apiStock": {
     "total": 509,
     "available": 509,
@@ -171,7 +171,7 @@
   }
  ],
  "coverage": {
-  "lookup": 73.1,
+  "lookup": 73.2,
   "qty": 26.8,
   "unknown": 0.1,
   "unknownSigs": [
@@ -301,12 +301,12 @@
    "weekStart": "2026-12-13",
    "weekEnd": "2026-12-19",
    "days": 4,
-   "invoices": 875,
+   "invoices": 897,
    "unknown": 1,
-   "b1": 357,
-   "b2": 247,
+   "b1": 363,
+   "b2": 251,
    "b3": 12,
-   "b4": 246,
+   "b4": 258,
    "gift": 11,
    "paper": 1,
    "plain": 0,
@@ -1898,7 +1898,7 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-16 01:10:51"
+   "fetchedAt": "2026-12-16 07:34:38"
   },
   {
    "date": "2026-12-15",
@@ -1947,28 +1947,28 @@
    "paper": 1,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-16 01:10:51"
+   "fetchedAt": "2026-12-16 07:34:38"
   },
   {
    "date": "2026-12-16",
-   "invoices": 127,
-   "lines": 168,
+   "invoices": 149,
+   "lines": 196,
    "noInvoiceGroups": 0,
    "noInvoiceQty": 0,
    "unknown": 0,
-   "byLookup": 121,
-   "byQty": 6,
+   "byLookup": 141,
+   "byQty": 8,
    "unknownSigs": [],
    "b2b": [],
-   "b1": 41,
-   "b2": 39,
+   "b1": 47,
+   "b2": 43,
    "b3": 3,
-   "b4": 44,
+   "b4": 56,
    "gift": 0,
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-16 01:10:51"
+   "fetchedAt": "2026-12-16 07:34:38"
   }
  ],
  "warnings": []
