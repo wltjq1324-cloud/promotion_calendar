@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "generated_at": "2026-12-16 00:34:00",
+ "generated_at": "2026-12-16 01:10:51",
  "source": "ourbox-openapi",
- "api_calls": 34,
+ "api_calls": 35,
  "fetched_days": 3,
- "elapsed_ms": 27070,
+ "elapsed_ms": 28370,
  "config": {
   "leadTimeDays": 7,
   "reviewDays": 7,
@@ -42,14 +42,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 144,
-    "adjusted": 144,
+    "boxes": 185,
+    "adjusted": 185,
     "since": "2026-12-14",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 3934,
-   "rawEst": 3934,
+   "est": 3893,
+   "rawEst": 3893,
    "apiStock": {
     "total": 4078,
     "available": 4078,
@@ -61,7 +61,7 @@
    "weekMax8": 1007,
    "target": 1176,
    "orderQty": 0,
-   "daysCover": 56.2,
+   "daysCover": 55.6,
    "warnings": [
     "조정 이력 af_qty 합 7,882 ≠ 장부 역산 4,078 — 장부 역산 값을 사용"
    ],
@@ -93,14 +93,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 76,
-    "adjusted": 76,
+    "boxes": 115,
+    "adjusted": 115,
     "since": "2026-12-14",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 433,
-   "rawEst": 433,
+   "est": 394,
+   "rawEst": 394,
    "apiStock": {
     "total": 509,
     "available": 509,
@@ -111,8 +111,8 @@
    "weekAvg": 500,
    "weekMax8": 786,
    "target": 1200,
-   "orderQty": 780,
-   "daysCover": 6.1,
+   "orderQty": 820,
+   "daysCover": 5.5,
    "warnings": [
     "조정 이력 af_qty 합 0 ≠ 장부 역산 509 — 장부 역산 값을 사용"
    ],
@@ -144,14 +144,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 5,
-    "adjusted": 5,
+    "boxes": 8,
+    "adjusted": 8,
     "since": "2026-12-14",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 1005,
-   "rawEst": 1005,
+   "est": 1002,
+   "rawEst": 1002,
    "apiStock": {
     "total": 1010,
     "available": 1010,
@@ -163,7 +163,7 @@
    "weekMax8": 44,
    "target": 62,
    "orderQty": 0,
-   "daysCover": 270.6,
+   "daysCover": 269.8,
    "warnings": [
     "조정 이력 af_qty 합 560 ≠ 장부 역산 1,010 — 장부 역산 값을 사용"
    ],
@@ -171,8 +171,8 @@
   }
  ],
  "coverage": {
-  "lookup": 72.8,
-  "qty": 27.1,
+  "lookup": 73.1,
+  "qty": 26.8,
   "unknown": 0.1,
   "unknownSigs": [
    "G-O025x1|G-O082x1|G-O083x1|G-O084x1|G-O094x1|G-O095x1|G-O128x1|G-O163x10 ×1",
@@ -301,12 +301,12 @@
    "weekStart": "2026-12-13",
    "weekEnd": "2026-12-19",
    "days": 4,
-   "invoices": 748,
+   "invoices": 875,
    "unknown": 1,
-   "b1": 316,
-   "b2": 208,
-   "b3": 9,
-   "b4": 202,
+   "b1": 357,
+   "b2": 247,
+   "b3": 12,
+   "b4": 246,
    "gift": 11,
    "paper": 1,
    "plain": 0,
@@ -1898,7 +1898,7 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-16 00:34:00"
+   "fetchedAt": "2026-12-16 01:10:51"
   },
   {
    "date": "2026-12-15",
@@ -1947,28 +1947,28 @@
    "paper": 1,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-16 00:34:00"
+   "fetchedAt": "2026-12-16 01:10:51"
   },
   {
    "date": "2026-12-16",
-   "invoices": 0,
-   "lines": 0,
+   "invoices": 127,
+   "lines": 168,
    "noInvoiceGroups": 0,
    "noInvoiceQty": 0,
    "unknown": 0,
-   "byLookup": 0,
-   "byQty": 0,
+   "byLookup": 121,
+   "byQty": 6,
    "unknownSigs": [],
    "b2b": [],
-   "b1": 0,
-   "b2": 0,
-   "b3": 0,
-   "b4": 0,
+   "b1": 41,
+   "b2": 39,
+   "b3": 3,
+   "b4": 44,
    "gift": 0,
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-16 00:34:00"
+   "fetchedAt": "2026-12-16 01:10:51"
   }
  ],
  "warnings": []
