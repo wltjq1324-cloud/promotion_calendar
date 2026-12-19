@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "generated_at": "2026-12-20 06:32:36",
+ "generated_at": "2026-12-20 07:34:43",
  "source": "ourbox-openapi",
  "api_calls": 36,
  "fetched_days": 4,
- "elapsed_ms": 30335,
+ "elapsed_ms": 29886,
  "config": {
   "leadTimeDays": 7,
   "reviewDays": 7,
@@ -1705,7 +1705,7 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-20 06:32:36"
+   "fetchedAt": "2026-12-20 07:34:43"
   },
   {
    "date": "2026-12-15",
@@ -1911,7 +1911,7 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-20 06:32:36"
+   "fetchedAt": "2026-12-20 07:34:43"
   },
   {
    "date": "2026-12-19",
@@ -1932,7 +1932,7 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-20 06:32:36"
+   "fetchedAt": "2026-12-20 07:34:43"
   },
   {
    "date": "2026-12-20",
@@ -1953,7 +1953,7 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-20 06:32:36"
+   "fetchedAt": "2026-12-20 07:34:43"
   }
  ],
  "warnings": []
