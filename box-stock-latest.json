@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "generated_at": "2026-12-20 07:34:43",
+ "generated_at": "2026-12-21 06:49:17",
  "source": "ourbox-openapi",
- "api_calls": 36,
+ "api_calls": 31,
  "fetched_days": 4,
- "elapsed_ms": 29886,
+ "elapsed_ms": 24007,
  "config": {
   "leadTimeDays": 7,
   "reviewDays": 7,
@@ -42,14 +42,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 502,
-    "adjusted": 502,
+    "boxes": 528,
+    "adjusted": 528,
     "since": "2026-12-14",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 3576,
-   "rawEst": 3576,
+   "est": 3550,
+   "rawEst": 3550,
    "apiStock": {
     "total": 4078,
     "available": 4078,
@@ -61,7 +61,7 @@
    "weekMax8": 674,
    "target": 1258,
    "orderQty": 0,
-   "daysCover": 47.8,
+   "daysCover": 47.4,
    "warnings": [
     "조정 이력 af_qty 합 7,882 ≠ 장부 역산 4,078 — 장부 역산 값을 사용"
    ],
@@ -93,14 +93,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 1049,
-    "adjusted": 1049,
+    "boxes": 1072,
+    "adjusted": 1072,
     "since": "2026-12-14",
     "unknownShare": 0,
-    "substituted": 540
+    "substituted": 563
    },
    "est": 0,
-   "rawEst": -540,
+   "rawEst": -563,
    "apiStock": {
     "total": 509,
     "available": 509,
@@ -115,7 +115,7 @@
    "daysCover": 0,
    "warnings": [
     "조정 이력 af_qty 합 0 ≠ 장부 역산 509 — 장부 역산 값을 사용",
-    "출고 박스가 재고를 540 초과 — 다른 호수로 대체 포장한 것으로 추정. 실물 확인 필요"
+    "출고 박스가 재고를 563 초과 — 다른 호수로 대체 포장한 것으로 추정. 실물 확인 필요"
    ],
    "receiptsDaily": {
     "2026-11-10": 1100,
@@ -145,14 +145,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 45,
-    "adjusted": 45,
+    "boxes": 47,
+    "adjusted": 47,
     "since": "2026-12-14",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 965,
-   "rawEst": 965,
+   "est": 963,
+   "rawEst": 963,
    "apiStock": {
     "total": 1010,
     "available": 1010,
@@ -164,7 +164,7 @@
    "weekMax8": 49,
    "target": 65,
    "orderQty": 0,
-   "daysCover": 250.2,
+   "daysCover": 249.7,
    "warnings": [
     "조정 이력 af_qty 합 560 ≠ 장부 역산 1,010 — 장부 역산 값을 사용"
    ],
@@ -172,8 +172,8 @@
   }
  ],
  "coverage": {
-  "lookup": 66.9,
-  "qty": 33,
+  "lookup": 66.5,
+  "qty": 33.4,
   "unknown": 0.1,
   "unknownSigs": [
    "G-O025x1|G-O082x1|G-O083x1|G-O084x1|G-O094x1|G-O095x1|G-O128x1|G-O163x10 ×1",
@@ -301,13 +301,13 @@
   {
    "weekStart": "2026-12-20",
    "weekEnd": "2026-12-26",
-   "days": 1,
-   "invoices": 0,
+   "days": 2,
+   "invoices": 72,
    "unknown": 0,
-   "b1": 0,
-   "b2": 0,
-   "b3": 0,
-   "b4": 0,
+   "b1": 26,
+   "b2": 23,
+   "b3": 2,
+   "b4": 21,
    "gift": 0,
    "paper": 0,
    "plain": 0,
@@ -316,27 +316,6 @@
   }
  ],
  "daily": [
-  {
-   "date": "2026-11-09",
-   "invoices": 340,
-   "lines": 575,
-   "noInvoiceGroups": 0,
-   "noInvoiceQty": 0,
-   "unknown": 0,
-   "byLookup": 275,
-   "byQty": 65,
-   "unknownSigs": [],
-   "b2b": [],
-   "b1": 141,
-   "b2": 148,
-   "b3": 3,
-   "b4": 39,
-   "gift": 9,
-   "paper": 0,
-   "plain": 0,
-   "other": 0,
-   "fetchedAt": "2026-11-11 11:38:08"
-  },
   {
    "date": "2026-11-10",
    "invoices": 226,
@@ -1705,7 +1684,7 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-20 07:34:43"
+   "fetchedAt": "2026-12-21 06:49:17"
   },
   {
    "date": "2026-12-15",
@@ -1932,28 +1911,49 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-20 07:34:43"
+   "fetchedAt": "2026-12-21 06:49:17"
   },
   {
    "date": "2026-12-20",
-   "invoices": 0,
-   "lines": 0,
+   "invoices": 41,
+   "lines": 57,
    "noInvoiceGroups": 0,
    "noInvoiceQty": 0,
    "unknown": 0,
-   "byLookup": 0,
-   "byQty": 0,
+   "byLookup": 39,
+   "byQty": 2,
    "unknownSigs": [],
    "b2b": [],
-   "b1": 0,
-   "b2": 0,
-   "b3": 0,
-   "b4": 0,
+   "b1": 15,
+   "b2": 15,
+   "b3": 1,
+   "b4": 10,
    "gift": 0,
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-20 07:34:43"
+   "fetchedAt": "2026-12-21 06:49:17"
+  },
+  {
+   "date": "2026-12-21",
+   "invoices": 31,
+   "lines": 41,
+   "noInvoiceGroups": 0,
+   "noInvoiceQty": 0,
+   "unknown": 0,
+   "byLookup": 29,
+   "byQty": 2,
+   "unknownSigs": [],
+   "b2b": [],
+   "b1": 11,
+   "b2": 8,
+   "b3": 1,
+   "b4": 11,
+   "gift": 0,
+   "paper": 0,
+   "plain": 0,
+   "other": 0,
+   "fetchedAt": "2026-12-21 06:49:17"
   }
  ],
  "warnings": []
