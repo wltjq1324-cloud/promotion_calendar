@@ -400,27 +400,26 @@ function openLotModal(item){const e=item.expiry||expiryPlan(item),avg=Number(ite
 // 날짜 D 칸 = D 다음 날 아침 재고(D의 입고·출고가 반영된 값), 변화 = 바로 앞 기록과의 차이.
 // 하루 기록이 빠지면 그 칸은 '?'가 되고 그 변화는 다음 칸에 합쳐진다. 어긋난 건(ooo)은 lot-daily 를 만들 때 같은 두 기록으로 판정해 둔 것이다.
 // 출고와 상관없는 소비기한(가용이 없고 변화도 없는 불용 잔량)을 빼고 2개 이상일 때만 표를 만든다.
+// 어긋난 칸은 표에서 주황 테두리로만 알린다. 표 위에 따로 쓰던 판정 문구는 뺐다(2026-12-21, 표로 보여서 불필요).
 function nextKey(k){const x=parseKey(k);x.setDate(x.getDate()+1);return toKey(x)}
 function fifoFor(item){const days=[...((state.lotDaily&&state.lotDaily.days)||[])].sort((a,b)=>String(a.date).localeCompare(String(b.date))),ds=(state.realDays||[]).slice(-14),pc=item.product_code||item.company_code;if(!days.length||!ds.length)return null;
   const at=new Map(days.map((d,i)=>[d.date,i])),lots=r=>(r&&r.lots&&r.lots[pc])||{},Z={t:0,a:0};
   const pairs=ds.map(d=>{const i=at.get(nextKey(d));return i==null?null:{cur:days[i],prev:i?days[i-1]:null}});
   const exps=[...new Set(pairs.flatMap(p=>p?[p.cur,p.prev]:[]).flatMap(r=>Object.keys(lots(r))))].filter(e=>e!=='-').sort();
-  const events=[];let dec=0;
-  const all=exps.map(e=>{const cells=pairs.map((p,i)=>{if(!p)return {date:ds[i],miss:true};const a=lots(p.cur)[e]||Z,b=p.prev?lots(p.prev)[e]||Z:a,diff=a.t-b.t;if(diff<0)dec-=diff;
-      const ev=(p.cur.ooo||[]).find(x=>x.pc===pc&&x.exp===e);if(ev)events.push({date:ds[i],...ev});return {date:ds[i],t:a.t,av:Math.max(a.a,b.a),diff,ooo:!!ev}});
+  let oooQty=0;
+  const all=exps.map(e=>{const cells=pairs.map((p,i)=>{if(!p)return {date:ds[i],miss:true};const a=lots(p.cur)[e]||Z,b=p.prev?lots(p.prev)[e]||Z:a,diff=a.t-b.t;
+      const ev=(p.cur.ooo||[]).find(x=>x.pc===pc&&x.exp===e);if(ev)oooQty+=ev.qty;return {date:ds[i],t:a.t,av:Math.max(a.a,b.a),diff,ooo:!!ev}});
     const live=cells.filter(c=>!c.miss);return {exp:e,cells,net:live.reduce((s,c)=>s+c.diff,0),idle:live.every(c=>!c.diff&&!c.av),left:live.length?live[live.length-1].t:0}});
   const rows=all.filter(r=>!r.idle),idle=all.filter(r=>r.idle);if(rows.length<2)return null;
-  return {ds,rows,idleCount:idle.length,idleQty:idle.reduce((s,r)=>s+r.left,0),events:events.sort((x,y)=>x.date.localeCompare(y.date)),dec,oooQty:events.reduce((s,x)=>s+x.qty,0)}}
+  return {ds,rows,idleCount:idle.length,idleQty:idle.reduce((s,r)=>s+r.left,0),oooQty}}
 function dailyHtml(item){const ds=(state.realDays||[]).slice(-14),d=item.real_daily||{};if(!ds.length)return '';const W='일월화수목금토';
   const cell=(v,c)=>`<td class="num" style="${c||''}">${v?num(v):'<span class="muted">·</span>'}</td>`;
-  const f=item.fifo,md=x=>`${Number(x.slice(5,7))}/${Number(x.slice(8,10))}`,sign=n=>n>0?'+'+num(n):n<0?'−'+num(-n):'0';
+  const f=item.fifo,sign=n=>n>0?'+'+num(n):n<0?'−'+num(-n):'0';
   const lotCell=c=>c.miss?'<td class="num muted" title="다음 날 아침 기록이 없습니다">?</td>':`<td class="num${c.ooo?' ooo':''}" style="${c.diff<0?'color:var(--red);font-weight:900':c.diff>0?'color:var(--green);font-weight:900':'color:var(--muted);font-weight:600'}" title="${c.diff?'앞 기록보다 '+sign(c.diff):'변화 없음'}${c.ooo?' · 더 이른 소비기한으로 보낼 수 있었습니다':''}">${c.t||c.diff?num(c.t):'<span class="muted">·</span>'}</td>`;
-  const lotRows=!f?'':`<tr class="lot-sub"><th colspan="${ds.length+1}">소비기한별 남은 재고 <small>· 그날 입고·출고가 반영된 다음 날 아침 재고 · 빨강=줄어듦, 초록=늘어남</small></th><th class="num">14일 변화</th></tr>`
+  const lotRows=!f?'':`<tr class="lot-sub"><th colspan="${ds.length+1}">소비기한별 남은 재고 <small>· 그날 입고·출고가 반영된 다음 날 아침 재고 · 빨강=줄어듦, 초록=늘어남, 주황 테두리=순서 어긋남</small></th><th class="num">14일 변화</th></tr>`
     +f.rows.map(r=>`<tr><td><b>${r.exp}</b></td>${r.cells.map(lotCell).join('')}<td class="num" style="font-weight:900;${r.net<0?'color:var(--red)':r.net>0?'color:var(--green)':''}">${sign(r.net)}</td></tr>`).join('')
     +(f.idleCount?`<tr><td colspan="${ds.length+2}" class="muted" style="font-size:12px">가용이 없고 14일 동안 변화도 없는 소비기한 ${f.idleCount}개(합계 ${num(f.idleQty)}개 · 불용 등)는 줄였습니다.</td></tr>`:'');
-  const evLine=e=>`<br>· ${md(e.date)} — ${e.exp}분 <b>${num(e.qty)}</b>개가 빠졌습니다. ${e.olderN>1?`더 이른 소비기한 ${e.olderN}개(${e.older}분 등)에 가용이 합쳐서 ${num(e.olderLeft)}개`:`더 이른 ${e.older}분이 ${num(e.olderLeft)}개`} 남아 있어 그쪽에서 보낼 수 있었습니다.${(d[e.date]||{}).b?` (같은 날 대량출고 ${num(d[e.date].b)}개)`:''}`;
-  const verdict=!f?'':f.oooQty>0?`<div class="lot-note" style="color:var(--ink)"><span class="badge warn">순서 어긋남</span> 최근 14일 동안 줄어든 <b>${num(f.dec)}</b>개 중 <b style="color:var(--orange)">${num(f.oooQty)}</b>개가 순서와 다르게 빠졌습니다.${f.events.map(evLine).join('')}</div>`:`<div class="lot-note" style="color:var(--ink)"><span class="badge good">선입선출 문제 없음</span> 최근 14일 동안, 더 이른 소비기한으로 보낼 수 있었는데 늦은 소비기한에서 빠진 건이 없습니다.</div>`;
-  return `<div class="lot-note" style="margin-top:14px"><b>최근 14일 입고·출고${f?'와 소비기한별 재고':''}</b> (아워박스 입고완료일·출고완료일 기준)</div>${verdict}<div class="lot-scroll"><table><thead><tr><th></th>${ds.map(x=>`<th class="num">${x.slice(5).replace('-','/')}<br><small>${W[parseKey(x).getDay()]}</small></th>`).join('')}<th class="num">합계</th></tr></thead><tbody>
+  return `<div class="lot-note" style="margin-top:14px"><b>최근 14일 입고·출고${f?'와 소비기한별 재고':''}</b> (아워박스 입고완료일·출고완료일 기준)</div><div class="lot-scroll"><table><thead><tr><th></th>${ds.map(x=>`<th class="num">${x.slice(5).replace('-','/')}<br><small>${W[parseKey(x).getDay()]}</small></th>`).join('')}<th class="num">합계</th></tr></thead><tbody>
   <tr><td><b>입고</b></td>${ds.map(x=>{const q=(item.in_events||[]).filter(e=>e.date===x).reduce((s,e)=>s+e.qty,0);return cell(q,q?'color:var(--green);font-weight:900':'')}).join('')}${cell(ds.reduce((s,x)=>s+(item.in_events||[]).filter(e=>e.date===x).reduce((a,e)=>a+e.qty,0),0),'font-weight:900')}</tr>
   <tr><td><b>택배</b></td>${ds.map(x=>cell((d[x]||{}).p)).join('')}${cell(ds.reduce((s,x)=>s+((d[x]||{}).p||0),0),'font-weight:900')}</tr>
   <tr><td><b>대량출고</b></td>${ds.map(x=>cell((d[x]||{}).b,(d[x]||{}).b?'color:var(--orange);font-weight:900':'')).join('')}${cell(ds.reduce((s,x)=>s+((d[x]||{}).b||0),0),'font-weight:900')}</tr>${lotRows}</tbody></table></div>`}
