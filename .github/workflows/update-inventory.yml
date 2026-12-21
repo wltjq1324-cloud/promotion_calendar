@@ -51,6 +51,18 @@ jobs:
           OURBOX_API_SECRET_KEY: ${{ secrets.OURBOX_API_SECRET_KEY }}
         run: ./scripts/update-inventory.ps1
 
+      # /inven 선입선출 확인 표용: 오늘 아침 소비기한별 재고를 lot-daily.json 에 하루치로 쌓는다(최근 35일).
+      # 보조 자료라 여기서 실패해도 재고 스냅샷은 그대로 커밋한다.
+      - name: Record stock by expiry date
+        if: steps.guard.outputs.skip != 'true'
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          node scripts/lot-daily.test.js
+          if ($LASTEXITCODE -ne 0) { throw "lot-daily 테스트 실패 — 오늘 기록을 건너뜁니다." }
+          node scripts/lot-daily.mjs
+          if ($LASTEXITCODE -ne 0) { throw "lot-daily 실행 실패 — 오늘 기록을 건너뜁니다." }
+
       - name: Commit inventory snapshot
         if: steps.guard.outputs.skip != 'true'
         shell: pwsh
@@ -58,6 +70,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add inventory-latest.json
+          # 따로 담는다: 한 줄에 같이 쓰면 이 파일에 문제가 있을 때 재고 스냅샷까지 안 담긴다.
+          if (Test-Path lot-daily.json) { git add lot-daily.json }
           if (git diff --cached --quiet) {
             Write-Host "No inventory changes."
           } else {
