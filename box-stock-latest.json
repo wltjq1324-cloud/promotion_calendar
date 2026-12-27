@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "generated_at": "2026-12-27 07:34:43",
+ "generated_at": "2026-12-28 07:32:03",
  "source": "ourbox-openapi",
- "api_calls": 36,
+ "api_calls": 33,
  "fetched_days": 4,
- "elapsed_ms": 27698,
+ "elapsed_ms": 26501,
  "config": {
   "leadTimeDays": 7,
   "reviewDays": 7,
@@ -42,14 +42,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 1114,
-    "adjusted": 1114,
+    "boxes": 1124,
+    "adjusted": 1124,
     "since": "2026-12-14",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 2964,
-   "rawEst": 2964,
+   "est": 2954,
+   "rawEst": 2954,
    "apiStock": {
     "total": 4078,
     "available": 4078,
@@ -61,7 +61,7 @@
    "weekMax8": 674,
    "target": 1363,
    "orderQty": 0,
-   "daysCover": 36.5,
+   "daysCover": 36.4,
    "warnings": [
     "조정 이력 af_qty 합 7,882 ≠ 장부 역산 4,078 — 장부 역산 값을 사용"
    ],
@@ -92,14 +92,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 1640,
-    "adjusted": 1640,
+    "boxes": 1734,
+    "adjusted": 1734,
     "since": "2026-12-14",
     "unknownShare": 0,
-    "substituted": 1131
+    "substituted": 1225
    },
    "est": 0,
-   "rawEst": -1131,
+   "rawEst": -1225,
    "apiStock": {
     "total": 509,
     "available": 509,
@@ -114,7 +114,7 @@
    "daysCover": 0,
    "warnings": [
     "조정 이력 af_qty 합 4,072 ≠ 장부 역산 509 — 장부 역산 값을 사용",
-    "출고 박스가 재고를 1,131 초과 — 다른 호수로 대체 포장한 것으로 추정. 실물 확인 필요"
+    "출고 박스가 재고를 1,225 초과 — 다른 호수로 대체 포장한 것으로 추정. 실물 확인 필요"
    ],
    "receiptsDaily": {
     "2026-11-17": 1280
@@ -170,8 +170,8 @@
   }
  ],
  "coverage": {
-  "lookup": 65.8,
-  "qty": 34.1,
+  "lookup": 65.2,
+  "qty": 34.7,
   "unknown": 0.1,
   "unknownSigs": [
    "G-O025x2|G-O084x2|G-O094x4|G-O151x4|G-O163x6 ×1",
@@ -298,13 +298,13 @@
   {
    "weekStart": "2026-12-27",
    "weekEnd": "2027-01-02",
-   "days": 1,
-   "invoices": 0,
+   "days": 2,
+   "invoices": 136,
    "unknown": 0,
-   "b1": 0,
-   "b2": 0,
+   "b1": 10,
+   "b2": 94,
    "b3": 0,
-   "b4": 0,
+   "b4": 32,
    "gift": 0,
    "paper": 0,
    "plain": 0,
@@ -313,37 +313,6 @@
   }
  ],
  "daily": [
-  {
-   "date": "2026-11-16",
-   "invoices": 221,
-   "lines": 302,
-   "noInvoiceGroups": 1,
-   "noInvoiceQty": 1,
-   "unknown": 0,
-   "byLookup": 140,
-   "byQty": 81,
-   "unknownSigs": [],
-   "b2b": [
-    {
-     "code": "G-O142",
-     "productCode": "P000000000014600",
-     "name": "오리지널감자빵 100g 8개입",
-     "qty": 1,
-     "ch": [
-      "롯데홈쇼핑-직택배(일반)"
-     ]
-    }
-   ],
-   "b1": 136,
-   "b2": 62,
-   "b3": 6,
-   "b4": 12,
-   "gift": 5,
-   "paper": 0,
-   "plain": 0,
-   "other": 0,
-   "fetchedAt": "2026-11-18 09:01:39"
-  },
   {
    "date": "2026-11-17",
    "invoices": 195,
@@ -1415,7 +1384,7 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-27 07:34:43"
+   "fetchedAt": "2026-12-28 07:32:03"
   },
   {
    "date": "2026-12-15",
@@ -1876,10 +1845,41 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-27 07:34:43"
+   "fetchedAt": "2026-12-28 07:32:03"
   },
   {
    "date": "2026-12-27",
+   "invoices": 136,
+   "lines": 287,
+   "noInvoiceGroups": 20,
+   "noInvoiceQty": 20,
+   "unknown": 0,
+   "byLookup": 34,
+   "byQty": 102,
+   "unknownSigs": [],
+   "b2b": [
+    {
+     "code": "G-O034",
+     "productCode": "202927000028",
+     "name": "[L]오리지널 10개입",
+     "qty": 20,
+     "ch": [
+      "롯데홈쇼핑-직택배(일반)"
+     ]
+    }
+   ],
+   "b1": 10,
+   "b2": 94,
+   "b3": 0,
+   "b4": 32,
+   "gift": 0,
+   "paper": 0,
+   "plain": 0,
+   "other": 0,
+   "fetchedAt": "2026-12-28 07:32:03"
+  },
+  {
+   "date": "2026-12-28",
    "invoices": 0,
    "lines": 0,
    "noInvoiceGroups": 0,
@@ -1897,7 +1897,7 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-27 07:34:43"
+   "fetchedAt": "2026-12-28 07:32:03"
   }
  ],
  "warnings": []
