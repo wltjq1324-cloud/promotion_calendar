@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "generated_at": "2026-12-31 07:34:41",
+ "generated_at": "2027-01-01 07:34:37",
  "source": "ourbox-openapi",
- "api_calls": 34,
- "fetched_days": 4,
- "elapsed_ms": 37215,
+ "api_calls": 31,
+ "fetched_days": 3,
+ "elapsed_ms": 23102,
  "config": {
   "leadTimeDays": 7,
   "reviewDays": 7,
@@ -29,11 +29,11 @@
    "factor": 1,
    "lossRate": 0.1,
    "count": {
-    "date": "2026-12-14",
-    "dtm": "2026-12-14 10:36:31",
+    "date": "2026-12-31",
+    "dtm": "2026-12-31 10:03:03",
     "qty": 4078,
-    "afQtyRaw": 7882,
-    "adjQty": -11674,
+    "afQtyRaw": 2288,
+    "adjQty": -1494,
     "reason": "직접입력",
     "source": "ledger_identity"
    },
@@ -42,18 +42,18 @@
     "list": []
    },
    "usage": {
-    "boxes": 1494,
-    "adjusted": 1494,
-    "since": "2026-12-14",
+    "boxes": 19,
+    "adjusted": 19,
+    "since": "2026-12-31",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 2584,
-   "rawEst": 2584,
+   "est": 4059,
+   "rawEst": 4059,
    "apiStock": {
     "total": 4078,
-    "available": 4078,
-    "unavailable": 0,
+    "available": 2584,
+    "unavailable": 1494,
     "expected": 4078,
     "diff": 0
    },
@@ -61,9 +61,9 @@
    "weekMax8": 674,
    "target": 1363,
    "orderQty": 0,
-   "daysCover": 31.8,
+   "daysCover": 50,
    "warnings": [
-    "조정 이력 af_qty 합 7,882 ≠ 장부 역산 4,078 — 장부 역산 값을 사용"
+    "조정 이력 af_qty 합 2,288 ≠ 장부 역산 4,078 — 장부 역산 값을 사용"
    ],
    "receiptsDaily": {}
   },
@@ -77,11 +77,11 @@
    "factor": 1,
    "lossRate": 0.14,
    "count": {
-    "date": "2026-12-14",
-    "dtm": "2026-12-14 10:38:14",
+    "date": "2026-12-31",
+    "dtm": "2026-12-31 10:00:45",
     "qty": 509,
-    "afQtyRaw": 4072,
-    "adjQty": -8373,
+    "afQtyRaw": 0,
+    "adjQty": -509,
     "reason": "직접입력",
     "source": "ledger_identity"
    },
@@ -90,29 +90,28 @@
     "list": []
    },
    "usage": {
-    "boxes": 1915,
-    "adjusted": 1915,
-    "since": "2026-12-14",
+    "boxes": 12,
+    "adjusted": 12,
+    "since": "2026-12-31",
     "unknownShare": 0,
-    "substituted": 1406
+    "substituted": 0
    },
-   "est": 0,
-   "rawEst": -1406,
+   "est": 497,
+   "rawEst": 497,
    "apiStock": {
     "total": 509,
-    "available": 509,
-    "unavailable": 0,
+    "available": 0,
+    "unavailable": 509,
     "expected": 509,
     "diff": 0
    },
    "weekAvg": 629,
    "weekMax8": 1181,
    "target": 1510,
-   "orderQty": 1520,
-   "daysCover": 0,
+   "orderQty": 1020,
+   "daysCover": 5.5,
    "warnings": [
-    "조정 이력 af_qty 합 4,072 ≠ 장부 역산 509 — 장부 역산 값을 사용",
-    "출고 박스가 재고를 1,406 초과 — 다른 호수로 대체 포장한 것으로 추정. 실물 확인 필요"
+    "조정 이력 af_qty 합 0 ≠ 장부 역산 509 — 장부 역산 값을 사용"
    ],
    "receiptsDaily": {}
   },
@@ -126,11 +125,11 @@
    "factor": 1,
    "lossRate": 0,
    "count": {
-    "date": "2026-12-14",
-    "dtm": "2026-12-14 10:40:37",
+    "date": "2026-12-31",
+    "dtm": "2026-12-31 10:03:48",
     "qty": 1010,
-    "afQtyRaw": 560,
-    "adjQty": -782,
+    "afQtyRaw": 191,
+    "adjQty": -89,
     "reason": "직접입력",
     "source": "ledger_identity"
    },
@@ -139,18 +138,18 @@
     "list": []
    },
    "usage": {
-    "boxes": 89,
-    "adjusted": 89,
-    "since": "2026-12-14",
+    "boxes": 1,
+    "adjusted": 1,
+    "since": "2026-12-31",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 921,
-   "rawEst": 921,
+   "est": 1009,
+   "rawEst": 1009,
    "apiStock": {
     "total": 1010,
-    "available": 1010,
-    "unavailable": 0,
+    "available": 921,
+    "unavailable": 89,
     "expected": 1010,
     "diff": 0
    },
@@ -158,16 +157,16 @@
    "weekMax8": 49,
    "target": 77,
    "orderQty": 0,
-   "daysCover": 201.5,
+   "daysCover": 220.7,
    "warnings": [
-    "조정 이력 af_qty 합 560 ≠ 장부 역산 1,010 — 장부 역산 값을 사용"
+    "조정 이력 af_qty 합 191 ≠ 장부 역산 1,010 — 장부 역산 값을 사용"
    ],
    "receiptsDaily": {}
   }
  ],
  "coverage": {
-  "lookup": 66.1,
-  "qty": 33.9,
+  "lookup": 66.3,
+  "qty": 33.7,
   "unknown": 0,
   "unknownSigs": [
    "G-O163x30 ×1",
@@ -291,13 +290,13 @@
   {
    "weekStart": "2026-12-27",
    "weekEnd": "2027-01-02",
-   "days": 5,
-   "invoices": 801,
+   "days": 6,
+   "invoices": 1025,
    "unknown": 1,
-   "b1": 380,
-   "b2": 275,
-   "b3": 14,
-   "b4": 119,
+   "b1": 454,
+   "b2": 402,
+   "b3": 17,
+   "b4": 139,
    "gift": 12,
    "paper": 0,
    "plain": 0,
@@ -306,37 +305,6 @@
   }
  ],
  "daily": [
-  {
-   "date": "2026-11-20",
-   "invoices": 408,
-   "lines": 782,
-   "noInvoiceGroups": 1,
-   "noInvoiceQty": 450,
-   "unknown": 0,
-   "byLookup": 202,
-   "byQty": 206,
-   "unknownSigs": [],
-   "b2b": [
-    {
-     "code": "G-O084",
-     "productCode": "P000000000013036",
-     "name": "고르곤졸라 감자빵 6개입",
-     "qty": 450,
-     "ch": [
-      "밭(파머스베이크샵)"
-     ]
-    }
-   ],
-   "b1": 91,
-   "b2": 245,
-   "b3": 3,
-   "b4": 67,
-   "gift": 2,
-   "paper": 0,
-   "plain": 0,
-   "other": 0,
-   "fetchedAt": "2026-11-22 07:34:36"
-  },
   {
    "date": "2026-11-21",
    "invoices": 52,
@@ -1801,28 +1769,104 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-31 07:34:41"
+   "fetchedAt": "2027-01-01 07:34:37"
   },
   {
    "date": "2026-12-31",
-   "invoices": 63,
-   "lines": 90,
-   "noInvoiceGroups": 0,
-   "noInvoiceQty": 0,
+   "invoices": 242,
+   "lines": 398,
+   "noInvoiceGroups": 6,
+   "noInvoiceQty": 3786,
    "unknown": 0,
-   "byLookup": 62,
-   "byQty": 1,
+   "byLookup": 119,
+   "byQty": 123,
    "unknownSigs": [],
-   "b2b": [],
-   "b1": 31,
-   "b2": 17,
-   "b3": 0,
-   "b4": 14,
+   "b2b": [
+    {
+     "code": "G-O095",
+     "productCode": "202927000006",
+     "name": "치즈감자빵(5개입)",
+     "qty": 1728,
+     "ch": [
+      "밭(파머스베이크샵)"
+     ]
+    },
+    {
+     "code": "G-O022",
+     "productCode": "202927000001",
+     "name": "오리지널(10개입)",
+     "qty": 1640,
+     "ch": [
+      "밭(파머스베이크샵)"
+     ]
+    },
+    {
+     "code": "G-O094",
+     "productCode": "202927000003",
+     "name": "고구마빵(4개입)",
+     "qty": 288,
+     "ch": [
+      "밭(파머스베이크샵)"
+     ]
+    },
+    {
+     "code": "G-O064",
+     "productCode": "202916000002",
+     "name": "삼색 새참 도시락 6개입",
+     "qty": 96,
+     "ch": [
+      "밭(파머스베이크샵)"
+     ]
+    },
+    {
+     "code": "G-O128",
+     "productCode": "P000000000013696",
+     "name": "초당옥수수빵 5개입",
+     "qty": 24,
+     "ch": [
+      "밭(파머스베이크샵)"
+     ]
+    },
+    {
+     "code": "G-O154",
+     "productCode": "P000000000015602",
+     "name": "프리미엄선물세트 (2/2/2/2세트)",
+     "qty": 10,
+     "ch": [
+      "밭(파머스베이크샵)"
+     ]
+    }
+   ],
+   "b1": 86,
+   "b2": 132,
+   "b3": 2,
+   "b4": 21,
    "gift": 1,
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2026-12-31 07:34:41"
+   "fetchedAt": "2027-01-01 07:34:37"
+  },
+  {
+   "date": "2027-01-01",
+   "invoices": 45,
+   "lines": 61,
+   "noInvoiceGroups": 0,
+   "noInvoiceQty": 0,
+   "unknown": 0,
+   "byLookup": 40,
+   "byQty": 5,
+   "unknownSigs": [],
+   "b2b": [],
+   "b1": 19,
+   "b2": 12,
+   "b3": 1,
+   "b4": 13,
+   "gift": 0,
+   "paper": 0,
+   "plain": 0,
+   "other": 0,
+   "fetchedAt": "2027-01-01 07:34:37"
   }
  ],
  "warnings": []
