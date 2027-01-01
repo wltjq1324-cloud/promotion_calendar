@@ -1,10 +1,10 @@
 {
  "status": "ok",
- "generated_at": "2027-01-01 07:34:37",
+ "generated_at": "2027-01-02 07:34:36",
  "source": "ourbox-openapi",
- "api_calls": 31,
+ "api_calls": 30,
  "fetched_days": 3,
- "elapsed_ms": 23102,
+ "elapsed_ms": 20978,
  "config": {
   "leadTimeDays": 7,
   "reviewDays": 7,
@@ -42,14 +42,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 19,
-    "adjusted": 19,
+    "boxes": 53,
+    "adjusted": 53,
     "since": "2026-12-31",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 4059,
-   "rawEst": 4059,
+   "est": 4025,
+   "rawEst": 4025,
    "apiStock": {
     "total": 4078,
     "available": 2584,
@@ -61,7 +61,7 @@
    "weekMax8": 674,
    "target": 1363,
    "orderQty": 0,
-   "daysCover": 50,
+   "daysCover": 49.6,
    "warnings": [
     "조정 이력 af_qty 합 2,288 ≠ 장부 역산 4,078 — 장부 역산 값을 사용"
    ],
@@ -90,14 +90,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 12,
-    "adjusted": 12,
+    "boxes": 41,
+    "adjusted": 41,
     "since": "2026-12-31",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 497,
-   "rawEst": 497,
+   "est": 468,
+   "rawEst": 468,
    "apiStock": {
     "total": 509,
     "available": 0,
@@ -105,11 +105,11 @@
     "expected": 509,
     "diff": 0
    },
-   "weekAvg": 629,
+   "weekAvg": 638,
    "weekMax8": 1181,
-   "target": 1510,
-   "orderQty": 1020,
-   "daysCover": 5.5,
+   "target": 1531,
+   "orderQty": 1080,
+   "daysCover": 5.1,
    "warnings": [
     "조정 이력 af_qty 합 0 ≠ 장부 역산 509 — 장부 역산 값을 사용"
    ],
@@ -138,14 +138,14 @@
     "list": []
    },
    "usage": {
-    "boxes": 1,
-    "adjusted": 1,
+    "boxes": 2,
+    "adjusted": 2,
     "since": "2026-12-31",
     "unknownShare": 0,
     "substituted": 0
    },
-   "est": 1009,
-   "rawEst": 1009,
+   "est": 1008,
+   "rawEst": 1008,
    "apiStock": {
     "total": 1010,
     "available": 921,
@@ -153,11 +153,11 @@
     "expected": 1010,
     "diff": 0
    },
-   "weekAvg": 32,
+   "weekAvg": 31,
    "weekMax8": 49,
-   "target": 77,
+   "target": 74,
    "orderQty": 0,
-   "daysCover": 220.7,
+   "daysCover": 227.6,
    "warnings": [
     "조정 이력 af_qty 합 191 ≠ 장부 역산 1,010 — 장부 역산 값을 사용"
    ],
@@ -165,8 +165,8 @@
   }
  ],
  "coverage": {
-  "lookup": 66.3,
-  "qty": 33.7,
+  "lookup": 66.4,
+  "qty": 33.5,
   "unknown": 0,
   "unknownSigs": [
    "G-O163x30 ×1",
@@ -290,42 +290,21 @@
   {
    "weekStart": "2026-12-27",
    "weekEnd": "2027-01-02",
-   "days": 6,
-   "invoices": 1025,
+   "days": 7,
+   "invoices": 1112,
    "unknown": 1,
-   "b1": 454,
-   "b2": 402,
-   "b3": 17,
-   "b4": 139,
-   "gift": 12,
+   "b1": 488,
+   "b2": 431,
+   "b3": 18,
+   "b4": 160,
+   "gift": 14,
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "partial": true
+   "partial": false
   }
  ],
  "daily": [
-  {
-   "date": "2026-11-21",
-   "invoices": 52,
-   "lines": 84,
-   "noInvoiceGroups": 0,
-   "noInvoiceQty": 0,
-   "unknown": 0,
-   "byLookup": 37,
-   "byQty": 15,
-   "unknownSigs": [],
-   "b2b": [],
-   "b1": 22,
-   "b2": 19,
-   "b3": 0,
-   "b4": 10,
-   "gift": 1,
-   "paper": 0,
-   "plain": 0,
-   "other": 0,
-   "fetchedAt": "2026-11-23 07:34:37"
-  },
   {
    "date": "2026-11-22",
    "invoices": 45,
@@ -1845,28 +1824,49 @@
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2027-01-01 07:34:37"
+   "fetchedAt": "2027-01-02 07:34:36"
   },
   {
    "date": "2027-01-01",
-   "invoices": 45,
-   "lines": 61,
+   "invoices": 132,
+   "lines": 189,
    "noInvoiceGroups": 0,
    "noInvoiceQty": 0,
    "unknown": 0,
-   "byLookup": 40,
-   "byQty": 5,
+   "byLookup": 114,
+   "byQty": 18,
    "unknownSigs": [],
    "b2b": [],
-   "b1": 19,
-   "b2": 12,
-   "b3": 1,
-   "b4": 13,
+   "b1": 53,
+   "b2": 41,
+   "b3": 2,
+   "b4": 34,
+   "gift": 2,
+   "paper": 0,
+   "plain": 0,
+   "other": 0,
+   "fetchedAt": "2027-01-02 07:34:36"
+  },
+  {
+   "date": "2027-01-02",
+   "invoices": 0,
+   "lines": 0,
+   "noInvoiceGroups": 0,
+   "noInvoiceQty": 0,
+   "unknown": 0,
+   "byLookup": 0,
+   "byQty": 0,
+   "unknownSigs": [],
+   "b2b": [],
+   "b1": 0,
+   "b2": 0,
+   "b3": 0,
+   "b4": 0,
    "gift": 0,
    "paper": 0,
    "plain": 0,
    "other": 0,
-   "fetchedAt": "2027-01-01 07:34:37"
+   "fetchedAt": "2027-01-02 07:34:36"
   }
  ],
  "warnings": []
